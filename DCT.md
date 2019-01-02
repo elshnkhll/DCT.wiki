@@ -1,0 +1,1 @@
+It is a PHP code of two functions using Discrete cosine transform algorithm for extrapolation of time data series
